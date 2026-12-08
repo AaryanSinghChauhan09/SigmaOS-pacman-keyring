@@ -65,7 +65,7 @@ fn main() {
                     status: parse_key_status(&args[5]),
                     created: std::time::SystemTime::now()
                         .duration_since(std::time::UNIX_EPOCH)
-                        .unwrap()
+                        .unwrap_or_default()
                         .as_secs(),
                     expires: None,
                 };

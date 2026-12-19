@@ -1,6 +1,6 @@
 ---
 name: sigmaos-pacman-keyring-maintenance
-description: Maintain SigmaOS-pacman-keyring (system): Maintain SigmaOS-pacman-keyring implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-pacman-keyring (system): Maintain SigmaOS-pacman-keyring implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-pacman-keyring Maintenance & Parity Skill

@@ -1,5 +1,5 @@
 name = "SigmaOS-pacman-keyring"
-description = "SigmaOS keyring management for GPG keys"
+description = "pacman keyring management - key import, trust, and listing"
 version = "0.1.0"
 license = "GPL-3.0-or-later"
 

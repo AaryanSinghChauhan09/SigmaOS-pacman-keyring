@@ -4,7 +4,7 @@ SigmaOS keyring management for GPG keys
 
 ## Overview
 
-`SigmaOS-pacman-keyring` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-pacman-keyring` — pacman keyring management - key import, trust, and listing. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

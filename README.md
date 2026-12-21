@@ -35,5 +35,5 @@ sigmaos-pacman-keyring remove 12345678
 ## See Also
 
 - [SigmaOS-pacman](https://github.com/AaryanSinghChauhan09/SigmaOS-pacman)
-- [SigmaOS-sigmaos-repo-add](https://github.com/AaryanSinghChauhan09/SigmaOS-sigmaos-repo-add)
+- [SigmaOS-sigmaos-repo-add](https://github.com/AaryanSinghChauhan09/SigmaOS-repo-add)
 - [SigmaOS-reflector](https://github.com/AaryanSinghChauhan09/SigmaOS-reflector)

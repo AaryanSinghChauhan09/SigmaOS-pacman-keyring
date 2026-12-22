@@ -6,7 +6,7 @@ SigmaOS keyring management for GPG keys
 
 SigmaOS-pacman-keyring is a SigmaOS component. 
 
-**Provides:** (none declared)
+**Provides:** `pacman-keyring`, `sigmaos-pacman-keyring`
 
 **Depends on:** (none)
 

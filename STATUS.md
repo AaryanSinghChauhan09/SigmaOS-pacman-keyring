@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS keyring management for GPG keys
+- **Description:** pacman keyring management - key import, trust, and listing
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-pacman-keyring` · Version `0.1.0` · Kind `-pacman-keyring` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

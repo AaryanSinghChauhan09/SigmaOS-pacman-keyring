@@ -34,6 +34,6 @@ sigmaos-pacman-keyring remove 12345678
 
 ## See Also
 
-- [SigmaOS-pacman](https://github.com/AaryanSinghChauhan09/SigmaOS-pacman)
-- [SigmaOS-sigmaos-repo-add](https://github.com/AaryanSinghChauhan09/SigmaOS-repo-add)
-- [SigmaOS-reflector](https://github.com/AaryanSinghChauhan09/SigmaOS-reflector)
+- [SigmaOS-pacman](https://github.com/AaryanSinghChauhan09/SigmaOS-pacman) — Universal Pacman wrapper for SigmaOS. Delegates to the system's pacman while tracking installs in the SigmaOS solver DB. Supports install, remove, and search actions. Generates /etc/pacman.d/sigmaos.conf with core/extra mirrors if needed.
+- [SigmaOS-repo-add](https://github.com/AaryanSinghChauhan09/SigmaOS-repo-add) — Add packages to a local pacman repository. Build repository database and manage local packages. Inspired by Arch Linux repo-add.
+- [SigmaOS-reflector](https://github.com/AaryanSinghChauhan09/SigmaOS-reflector) — Mirror reflector service for SigmaOS with latency-based mirror ranking

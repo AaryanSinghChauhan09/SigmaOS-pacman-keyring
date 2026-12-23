@@ -1,3 +1,4 @@
+[component]
 name = "SigmaOS-pacman-keyring"
 description = "pacman keyring management - key import, trust, and listing"
 version = "0.1.0"

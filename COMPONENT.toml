@@ -9,4 +9,4 @@ provides = ["pacman-keyring", "sigmaos-pacman-keyring"]
 depends_on = []
 
 [maturity]
-status = "implemented"
+status = "Implemented"
